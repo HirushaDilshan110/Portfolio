@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dilshan | Developer, Innovator & Tech Enthusiast</title>
+
+    <meta name="description"
+        content="Personal portfolio of Dilshan, a developer from the University of Vavuniya, Sri Lanka.">
+
+    <meta name="author" content="Dilshan">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Additional Highlight Styles -->
+    <style>
+
+        /* Highlight CV Button */
+
+        .cv {
+            background: #00e676 !important;
+            color: #000 !important;
+            padding: 12px 22px !important;
+            border-radius: 8px;
+            font-weight: 800;
+            transition: 0.3s;
+        }
+
+        .cv:hover {
+            background: #ffffff !important;
+            transform: translateY(-3px);
+        }
+
+        /* CV Highlight */
+
+        .cv-highlight {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #00e676;
+            color: #000;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-weight: 800;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .cv-highlight:hover {
+            background: white;
+            transform: translateY(-4px);
+        }
+
+        /* Project Images */
+
+        .project img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 12px;
+            display: block;
+        }
+
+        .project {
+            overflow: hidden;
+        }
+
+        /* Contact Highlight */
+
+        .contact {
+            border: 1px solid rgba(0, 230, 118, 0.35);
+            border-radius: 15px;
+            padding: 25px;
+        }
+
+        .contact ul li a {
+            transition: 0.3s;
+        }
+
+        .contact ul li a:hover {
+            color: #00e676;
+            transform: translateX(5px);
+        }
+
+        .contact-highlight {
+            color: #00e676;
+            font-weight: 800;
+        }
+
+        /* Project Buttons */
+
+        .project .actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .project .actions a:hover {
+            color: #00e676;
+        }
+
+        /* Image fallback */
+
+        .project img {
+            background: #151515;
+        }
+
+        /* Responsive */
+
+        @media(max-width: 768px) {
+            .project img {
+                height: 190px;
+            }
+
+            .contact {
+                padding: 15px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div id="loader" aria-hidden="true">
+        <span></span>
+    </div>
+
+    <div id="progress" aria-hidden="true"></div>
+
+    <div id="cursor" aria-hidden="true"></div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="nav">
+
+        <a href="#home" class="logo">
+            Dilshan<i>.</i>
+        </a>
+
+        <button id="menu"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="links">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+        <nav id="links">
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#projects">Projects</a>
+
+            <a href="#skills">Skills</a>
+
+            <a href="#contact">Contact</a>
+
+            <!-- Highlighted CV Button -->
+
+            <a class="cv"
+                href="C:\Users\user\Desktop\dilshan-portfolio (1)\portfolio\public\assets"
+                download="S.R.H.D.  RAJAPAKSHA CV (1)">
+
+                <i class="fa-solid fa-download"></i>
+                Download CV
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main id="main">
+
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section id="home" class="hero">
+
+            <canvas id="particles" aria-hidden="true"></canvas>
+
+            <div class="rings" aria-hidden="true">
+                <b></b>
+                <b></b>
+            </div>
+
+            <div class="giant" aria-hidden="true">
+                DILS<em>H</em>AN
+            </div>
+
+            <img
+                class="portrait"
+                src="images/profile.webp"
+                alt="Dilshan wearing a black suit"
+                width="1070"
+                height="1470">
+
+            <div class="intro">
+
+                <p>HELLO, I'M</p>
+
+                <h1>DILSHAN</h1>
+
+            </div>
+
+            <div class="pitch">
+
+                <h2>
+                    Developer | Innovator | Tech Enthusiast
+                </h2>
+
+                <p>
+                    I turn ideas into working software,
+                    from desktop systems to the web.
+                </p>
+
+                <a class="btn" href="#projects">
+                    EXPLORE MY WORK
+                </a>
+
+                <br>
+
+                <!-- CV Download Highlight -->
+
+                <a class="cv-highlight"
+                    href="C:\Users\user\Desktop\dilshan-portfolio (1)\portfolio\public\assets"
+                    download="S.R.H.D.  RAJAPAKSHA CV (1)">
+
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                    DOWNLOAD MY CV
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section id="about" class="wrap reveal">
+
+            <h2 class="title">About Me</h2>
+
+            <div class="about">
+
+                <p class="lead">
+
+                    I'm Dilshan, a developer who learns by building.
+                    I like clear code, useful tools and interfaces
+                    that feel good to use.
+
+                </p>
+
+                <article class="glass">
+
+                    <h3>
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        Education
+                    </h3>
+
+                    <p>University of Vavuniya</p>
+
+                </article>
+
+
+                <article class="glass">
+
+                    <h3>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Location
+                    </h3>
+
+                    <p>Sri Lanka</p>
+
+                </article>
+
+
+                <article class="glass">
+
+                    <h3>
+                        <i class="fa-solid fa-code"></i>
+                        Professional Interests
+                    </h3>
+
+                    <p>
+                        Software development, problem solving
+                        and product design.
+                    </p>
+
+                </article>
+
+
+                <article class="glass">
+
+                    <h3>
+                        <i class="fa-solid fa-microchip"></i>
+                        Technology Interests
+                    </h3>
+
+                    <p>
+                        Web applications, databases and emerging technology.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+
+        <section id="projects" class="wrap reveal">
+
+            <h2 class="title">My Projects</h2>
+
+            <div class="projects">
+
+
+                <!-- PROJECT 01 -->
+
+                <article class="project">
+
+                    <img
+                        src="C:\Users\user\Desktop\dilshan-portfolio (1)\New folder\WhatsApp Image 2026-12-16 at 15.39.45 (2).jpeg"
+"C:\Users\user\Desktop\dilshan-portfolio (1)\New folder\WhatsApp Image 2026-12-16 at 15.39.45 (3).jpeg"
+"C:\Users\user\Desktop\dilshan-portfolio (1)\New folder\WhatsApp Image 2026-12-16 at 15.39.45 (5).jpeg"
+"C:\Users\user\Desktop\dilshan-portfolio (1)\New folder\1.png.jpeg"
+"C:\Users\user\Desktop\dilshan-portfolio (1)\New folder\WhatsApp Image 2026-12-16 at 15.39.38.jpeg"
+                        alt="Blind Case project preview"
+                        loading="lazy">
+
+                    <div>
+
+                        <h3>Blind Case</h3>
+
+                        <p>
+                            A case-based project designed to demonstrate
+                            software development and database management.
+                        </p>
+
+                        <small>Java | MySQL</small>
+
+                        <p class="actions">
+
+                            <a class="btn"
+                                href="https://github.com/your-username/blind-case"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View Project
+
+                            </a>
+
+                            <a href="https://github.com/your-username"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub">
+
+                                <i class="fa-brands fa-github"></i>
+
+                            </a>
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 02 -->
+
+                <article class="project">
+
+                    <img
+                        src="images/projects/employee.svg"
+                        alt="Employee Management System project preview"
+                        loading="lazy">
+
+                    <div>
+
+                        <h3>Employee Management System</h3>
+
+                        <p>
+                            A system that allows users to add,
+                            update, manage and search employee records
+                            in one place.
+                        </p>
+
+                        <small>Java | MySQL</small>
+
+                        <p class="actions">
+
+                            <a class="btn"
+                                href="https://github.com/your-username/employee-management"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View Project
+
+                            </a>
+
+                            <a href="https://github.com/your-username"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub">
+
+                                <i class="fa-brands fa-github"></i>
+
+                            </a>
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 03 -->
+
+                <article class="project">
+
+                    <img
+                        src="images/projects/number-finder.svg"
+                        alt="Mobile Number Finder project preview"
+                        loading="lazy">
+
+                    <div>
+
+                        <h3>Mobile Number Finder</h3>
+
+                        <p>
+                            A simple application that helps users
+                            quickly find saved mobile numbers
+                            using contact names.
+                        </p>
+
+                        <small>JavaScript | HTML | CSS</small>
+
+                        <p class="actions">
+
+                            <a class="btn"
+                                href="https://github.com/HirushaDilshan110/Employee-System"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View Project
+
+                            </a>
+
+                            <a href="https://github.com/your-username"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub">
+
+                                <i class="fa-brands fa-github"></i>
+
+                            </a>
+
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS SECTION ================= -->
+
+        <section id="skills" class="wrap reveal">
+
+            <h2 class="title">My Skills</h2>
+
+            <ul class="skills">
+
+                <li>
+                    <i class="fa-solid fa-code"></i>
+                    C / C++
+                </li>
+
+                <li>
+                    <i class="fa-brands fa-java"></i>
+                    Java
+                </li>
+
+                <li>
+                    <i class="fa-brands fa-python"></i>
+                    Python
+                </li>
+
+                <li>
+                    <i class="fa-brands fa-js"></i>
+                    JavaScript
+                </li>
+
+                <li>
+                    <i class="fa-brands fa-html5"></i>
+                    HTML
+                </li>
+
+                <li>
+                    <i class="fa-brands fa-css3-alt"></i>
+                    CSS
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-database"></i>
+                    MySQL
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    video Editor
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-globe"></i>
+                    Web Development
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section id="contact" class="wrap reveal">
+
+            <h2 class="title">Let's Talk</h2>
+
+            <div class="contact">
+
+                <h3 class="contact-highlight">
+                    Get In Touch With Me
+                </h3>
+
+                <p>
+                    Have a project idea or want to connect?
+                    Feel free to contact me.
+                </p>
+
+
+                <!-- CONTACT DETAILS -->
+
+                <ul>
+
+                    <!-- WhatsApp -->
+
+                    <li>
+
+                        <a href="https://wa.me/94702946830"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                            WhatsApp
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- Email -->
+
+                    <li>
+
+                        <a href="mailto:hirusha20030516@gmail.com">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <span class="contact-highlight">
+                                hirusha20030516@gmail.com
+                            </span>
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- GitHub -->
+
+                    <li>
+
+                        <a href="https://github.com/HirushaDilshan110"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-github"></i>
+
+                            GitHub
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- LinkedIn -->
+
+                    <li>
+
+                        <a href="https://www.linkedin.com/in/hirusha-dilshan-06b11a37a"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-linkedin"></i>
+
+                            LinkedIn
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- Location -->
+
+                    <li>
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Sri Lanka
+
+                        </span>
+
+                    </li>
+
+                </ul>
+
+
+                <!-- CONTACT FORM -->
+
+                <form id="form" action="/api/contact" method="post">
+
+                    <label>
+
+                        Name
+
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                            minlength="2"
+                            maxlength="80">
+
+                    </label>
+
+
+                    <label>
+
+                        Email
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                            maxlength="120">
+
+                    </label>
+
+
+                    <label>
+
+                        Message
+
+                        <textarea
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                            minlength="10"
+                            maxlength="2000"></textarea>
+
+                    </label>
+
+
+                    <button class="btn green" type="submit">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Send Message
+
+                    </button>
+
+
+                    <p id="status" role="status"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © <span id="year"></span> Dilshan.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Designed & Developed with
+            <i class="fa-solid fa-heart"></i>
+        </p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <script src="js/navigation.js"></script>
+
+    <script src="js/animations.js"></script>
+
+    <script src="js/main.js"></script>
+
+
+    <!-- Automatic Current Year -->
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+
+</body>
+
+</html>
